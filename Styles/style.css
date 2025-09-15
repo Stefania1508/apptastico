@@ -1,0 +1,437 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;  
+    width: 100%;
+}
+
+p{
+    color: #b7b7b7
+}
+
+header {
+  width: 100%;
+  background: #4e5d68;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 170px 30px 150px;
+}
+
+nav #Logo img {
+  width: 130px;
+}
+
+nav .menu {
+  display: flex;
+  align-items: center;
+  gap: 50px; 
+}
+
+nav .menu a {
+  color: #ffffff;
+  padding: 10px;
+  text-decoration: none;
+}
+
+#active {
+    background: linear-gradient(#39434a, #47535c);
+    padding: 7px 20px;
+    border-radius: 20px;
+    box-shadow: 0 1px 0px rgba(255, 255, 255, 0.3), inset 0 -0px 0px rgba(255, 255, 255, 0.6);
+}
+
+.inicio{
+    display: flex;
+    padding: 0px 140px;
+    gap: 200px;
+    background: #4e5d68;
+    align-items: center;
+}
+
+.inicio #iphone{
+    width: 400px;
+}
+
+.inicio h1{
+    color: #ffffff;
+    font-size: 60px;
+}
+
+.sep{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 600px;
+}
+
+.sep p{
+    font-size: 20px;
+}
+
+.blanco{
+    color: #ffffff;
+}
+
+.botones{
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    align-items: center;
+}
+
+.botones a{
+    color: #ffffff;
+    font-size: 19px;
+}
+
+.botones button{
+    background:#3D93D1;
+    color: rgb(255, 255, 255) ;
+    padding: 11px 45px;
+    border-radius: 20px;
+    border: 0px;  
+    font-size: 17px;
+}
+
+.marcas{
+    display: flex;
+    padding: 20px 140px;
+    background: #EDEDED;
+    justify-content: space-between;
+}
+
+.servicios{
+    display: flex;
+    padding: 80px 130px 0px 130px;
+}
+
+.servicio{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 9px;
+    text-align: center;
+}
+
+.servicio h3{
+    margin-top: 25px;
+    color: #7D8F9B;
+}
+
+.servicio p{
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.servicio button{
+    background:#3D93D1;
+    color: rgb(255, 255, 255) ;
+    padding: 10px 23px;
+    border-radius: 5px;
+    border: 0px;  
+    margin-top: 25px;
+}
+
+.imagenes{
+    padding: 80px ;
+}
+
+.selec{
+    display: flex;
+    align-items: center;
+}
+
+.imagen{
+    display: flex;
+    padding: 20px 0px;
+    justify-content: space-around;
+}
+
+.our{
+    display: flex;
+    padding: 0px 100px;
+}
+
+.our p{
+    line-height: 1.4;
+}
+
+.derecha{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 50px 20px 0px;
+    width: 90%;
+}
+
+.from{
+    display: flex;
+    align-items: center;
+}
+
+.igual{
+    display: flex;
+    margin: 20px 0px;
+    gap: 20px;
+}
+
+.igual  img{
+    width: 160px;
+}
+
+span{
+    color: #5DA4D8;
+}
+
+.iguales{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.gris{
+    color: #D7D7D7;
+}
+
+.izquierda{
+    margin: 20px 0px 20px 40px;
+}
+
+.div1{
+    display: flex;
+    flex-direction: column;
+    margin: 16px 0px;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+
+}
+
+footer{
+    margin: 0px 100px;
+}
+
+.footer{
+    border-top: 1.5px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    padding: 20px 100px;
+    justify-content: space-between;
+}
+
+@media (max-width: 1279px){
+    .inicio{
+        gap:80px;
+        padding: 0px 90px;
+    }
+
+    .inicio h1{
+        font-size: 34px;
+    }
+
+    .sep p {
+        font-size: 16px;
+    }
+
+    .inicio #iphone {
+        width: 300px;
+    }
+
+    .botones button {
+        padding: 7px 25px;
+        font-size: 15px;
+    }
+
+    .botones a {
+        font-size: 15px;
+    }
+
+    .marcas {
+        padding: 20px 115px;
+    }
+    
+    .imagenes {
+        padding: 50px;
+    }
+
+    .imagen img{
+        width: 200px;
+    }
+
+    .our {
+        padding: 0px 50px;
+    }
+
+    .derecha{
+        margin: 10px 10px 20px 0px;
+        width: auto;
+    }
+}
+
+@media (max-width: 920px){
+    nav {
+        padding: 25px 20px 25px 20px;
+    }
+
+    .inicio {
+        gap: 60px;
+        padding: 0px 20px;
+    }
+
+    .marcas {
+        padding: 20px 30px;
+    }
+
+    .servicios {
+        padding: 50px 80px 0px 80px;
+    }
+
+    .imagen img {
+        width: 150px;
+    }
+
+    .our {
+        padding: 0px 10px;
+    }
+
+    .our p {
+         font-size: 12px;
+    }
+
+    footer {
+        margin: 0px 20px;
+    }
+}
+
+
+@media (max-width: 769px){
+    nav {
+        padding: 10px 10px;
+        align-items: center;
+    }
+
+    nav .menu {
+        gap: 20px;
+    }
+
+    nav #Logo img {
+        width: 80px;
+    }
+
+    #active {
+        padding: 6px 18px;
+    }
+
+    .inicio {
+        gap: 20px;
+        padding: 0px 5px;
+    }
+
+    .inicio #iphone {
+        width: 140px;
+    }
+
+    .inicio h1 {
+        font-size: 24px;
+    }
+
+    .sep p {
+        font-size: 10px;
+    }
+
+    .botones {
+        gap: 10px;
+        margin-top: 5px;
+    }
+
+    .sep {
+        gap: 9px;
+    }
+
+    nav {
+        padding: 10px 10px 10px 10px;
+    }
+
+    .botones button {
+         font-size: 10px;
+    }    
+
+    .marcas {
+        padding: 20px 10px;
+    }
+
+    .servicios {
+        padding: 40px 10px 0px 10px;
+    }
+
+    .imagen img {
+        width: 110px;
+    }
+
+    .imagenes{
+        padding: 5px;
+    }
+
+    .our {
+        flex-direction: column;
+    }
+
+    .izquierda {
+        margin: 20px 0px;
+    }
+
+    .footer {
+        padding: 20px 10px;
+    }
+}
+
+@media (max-width: 480px ){
+    .inicio #iphone {
+        width: 0px;
+    }
+
+    #active {
+        padding: 6px 10px;
+    }
+
+    nav .menu a {
+        padding: 0px;
+    }
+
+    .marcas img{
+        width: 1px;
+    }
+
+    .marcas img {
+        width: 40px;
+    }
+
+    .servicios{
+        flex-wrap: wrap;
+    }
+
+    .imagen {
+        flex-wrap: wrap;
+    }
+
+    .imagen img {
+        width: 150px;
+    }
+
+    .footer img {
+        width: 20px;
+    }
+}
+
+
+
+
+
